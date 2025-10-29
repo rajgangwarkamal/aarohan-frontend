@@ -1,0 +1,24 @@
+/* theme.css — Tailwind v4 format: only custom properties and @keyframes */
+
+@theme {
+  /* Brand colors as CSS custom properties */
+  --color-brand1: #0f172a;
+  --color-brand2: #0ea5a4;
+  --color-brand3: #7c3aed;
+
+  /* Accent gradients (you can still reference as vars in utilities) */
+  --gradient-1: linear-gradient(90deg, var(--color-brand3) 0%, var(--color-brand2) 100%);
+
+  /* Keyframes only (allowed inside @theme) */
+  @keyframes floaty {
+    0%   { transform: translateY(0px); }
+    50%  { transform: translateY(-12px); }
+    100% { transform: translateY(0px); }
+  }
+
+  @keyframes gradientShift {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+}
